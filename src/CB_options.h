@@ -10,7 +10,8 @@
                 RampupWind,     &
                 RampupForcing,  &
                 ideal,          &
-                runoff
+                runoff,         &
+                post_inv
 
       character(LEN=20)         &
                 BndyCond,       &
@@ -53,9 +54,10 @@
                 BDF,            & ! 0: standard, 1: Backward diff formula (2nd order)
                 visc_method,    & ! choice of calc of visc coeff
                 startdate,      & ! starting date
-                enddate           ! end date
-
-      common/options/           &
+                enddate,        & ! end date
+                post_inv          ! if true, posting strain rate and stress invariants (deformations)  
+      
+                common/options/           &
                 linearization,  & ! Tremblay, Zhang
                 regularization, & ! tanh, Kreyscher
                 ini_guess,      & ! freedrift, previous time step
