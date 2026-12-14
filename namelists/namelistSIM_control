@@ -20,6 +20,7 @@
     visc_method = 2
     solver = 2
     BasalStress = .false.
+    post_inv    = .true.
 /
 
 &numerical_param_nml
